@@ -6,6 +6,7 @@ import { db } from '../firebase';
 import questionsData from '../questions.json';
 import profilesData from '../profiles.json';
 import styles from './page.module.css';
+import Link from 'next/link';
 
 export default function Home() {
   const [step, setStep] = useState('name'); // 'name', 'quiz', 'complete'
@@ -272,9 +273,11 @@ export default function Home() {
               </div>
             ))}
           </div>
-          <button onClick={restartQuiz} className={styles.button}>
-            Take Another Test
-          </button>
+          <div className={styles.buttonsContainer}>
+            <button onClick={restartQuiz} className={styles.button}>
+              Take Another Test
+            </button>
+          </div>
         </div>
       </div>
     );

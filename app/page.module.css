@@ -91,6 +91,33 @@
   transform: none;
 }
 
+.buttonsContainer {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.statsButton {
+  padding: 16px 40px;
+  font-size: 18px;
+  font-weight: bold;
+  background-color: #059669;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(5, 150, 105, 0.4);
+}
+
+.statsButton:hover {
+  transform: translateY(-2px);
+  background-color: #047857;
+  box-shadow: 0 6px 20px rgba(5, 150, 105, 0.6);
+}
+
 .questionsContainer {
   display: flex;
   flex-direction: column;
