@@ -1,92 +1,92 @@
 [
   {
     "id": 1,
-    "question": "When scientists describe a theory as \"beautiful,\" what does that mean to you?",
+    "question": "When choosing a new hobby, what guides you most?",
     "choices": [
-      { "text": "It's just their personal emotional reaction.", "category": "subjectivism", "points": 10 },
-      { "text": "Beauty reflects deeper cognitive properties that can guide truth.", "category": "objectivism", "points": 10 },
-      { "text": "It's partly personal, partly cultural convention.", "category": "neutralism", "points": 10 }
+      { "text": "Going with whatever feels exciting in the moment.", "category": "subjectivism", "points": 10 },
+      { "text": "Researching facts, benefits, and structured methods.", "category": "objectivism", "points": 10 },
+      { "text": "Observing what people around me enjoy and what seems practical.", "category": "neutralism", "points": 10 }
     ]
   },
   {
     "id": 2,
-    "question": "Rosalind Franklin's remark that the double helix was \"too pretty not to be true\" shows:",
+    "question": "How do you decide whether a claim is trustworthy?",
     "choices": [
-      { "text": "A personal aesthetic feeling, not evidence.", "category": "subjectivism", "points": 10 },
-      { "text": "Aesthetic emotions can reliably indicate scientific validity.", "category": "objectivism", "points": 10 },
-      { "text": "It's an interesting comment but not decisive.", "category": "neutralism", "points": 10 }
+      { "text": "By checking data, sources, and logical consistency.", "category": "objectivism", "points": 10 },
+      { "text": "By evaluating how convincing or \"right\" it feels.", "category": "subjectivism", "points": 10 },
+      { "text": "By considering whether it matches real-life experience or common patterns.", "category": "neutralism", "points": 10 }
     ]
   },
   {
     "id": 3,
-    "question": "Should emotions play a role in scientific reasoning?",
+    "question": "How do you typically solve a problem?",
     "choices": [
-      { "text": "Yes, but only as private inspiration.", "category": "subjectivism", "points": 10 },
-      { "text": "Yes, they help determine salience and guide rational choices.", "category": "objectivism", "points": 10 },
-      { "text": "They might matter, but only indirectly.", "category": "neutralism", "points": 10 }
+      { "text": "Trying things out and seeing what works through practice.", "category": "neutralism", "points": 10 },
+      { "text": "Following instinct and adjusting based on intuition.", "category": "subjectivism", "points": 10 },
+      { "text": "Breaking it down into steps and analyzing it.", "category": "objectivism", "points": 10 }
     ]
   },
   {
     "id": 4,
-    "question": "Michael Polanyi argued emotions are ineffable and personal. Do you agree?",
+    "question": "When you read news about a complex issue, what influences your judgment most?",
     "choices": [
-      { "text": "Yes, emotions can't be fully communicated.", "category": "subjectivism", "points": 10 },
-      { "text": "No, emotions can be calibrated socially and studied empirically.", "category": "objectivism", "points": 10 },
-      { "text": "Some emotions are ineffable, others can be shared.", "category": "neutralism", "points": 10 }
+      { "text": "Your emotional reaction or the narrative that resonates most.", "category": "subjectivism", "points": 10 },
+      { "text": "Accounts from ordinary people and observed outcomes.", "category": "neutralism", "points": 10 },
+      { "text": "Verified statistics and expert analysis.", "category": "objectivism", "points": 10 }
     ]
   },
   {
     "id": 5,
-    "question": "Barbara McClintock's \"feeling for the organism\" was:",
+    "question": "When choosing between two alternatives, what is your default approach?",
     "choices": [
-      { "text": "A unique personal sensibility that others couldn't grasp.", "category": "subjectivism", "points": 10 },
-      { "text": "A skill that could have been communicated with better methods.", "category": "objectivism", "points": 10 },
-      { "text": "Both personal and partly communicable.", "category": "neutralism", "points": 10 }
+      { "text": "Think about which one has worked for others or seems realistic.", "category": "neutralism", "points": 10 },
+      { "text": "Compare objective pros and cons side by side.", "category": "objectivism", "points": 10 },
+      { "text": "Choose whichever aligns with your emotional preference.", "category": "subjectivism", "points": 10 }
     ]
   },
   {
     "id": 6,
-    "question": "When philosophers dismiss emotions as irrational, they:",
+    "question": "When meeting someone new, how do you form impressions?",
     "choices": [
-      { "text": "Are right — emotions are too personal for science.", "category": "subjectivism", "points": 10 },
-      { "text": "Are wrong — emotions are crucial for rationality and salience.", "category": "objectivism", "points": 10 },
-      { "text": "Have a point, but emotions shouldn't be ignored entirely.", "category": "neutralism", "points": 10 }
+      { "text": "By observing their behavior over time and gathering information.", "category": "objectivism", "points": 10 },
+      { "text": "By trusting your gut feeling immediately.", "category": "subjectivism", "points": 10 },
+      { "text": "By paying attention to practical cues like actions and reputation.", "category": "neutralism", "points": 10 }
     ]
   },
   {
     "id": 7,
-    "question": "Shapin's idea that \"objectivity is intersubjectivity\" means:",
+    "question": "While planning a trip, what matters most to you?",
     "choices": [
-      { "text": "Objectivity is impossible; everything is personal.", "category": "subjectivism", "points": 10 },
-      { "text": "Shared practices create reliable standards of judgment.", "category": "objectivism", "points": 10 },
-      { "text": "It's partly true, but objectivity also has natural foundations.", "category": "neutralism", "points": 10 }
+      { "text": "The mood, vibe, or spontaneous excitement of the place.", "category": "subjectivism", "points": 10 },
+      { "text": "Reliable advice from people who have been there and what seems feasible.", "category": "neutralism", "points": 10 },
+      { "text": "A clear schedule, budget, and evidence-based planning.", "category": "objectivism", "points": 10 }
     ]
   },
   {
     "id": 8,
-    "question": "The \"Wine Aroma Wheel\" analogy shows:",
+    "question": "In discussions, what type of argument convinces you?",
     "choices": [
-      { "text": "Taste is personal; no wheel can change that.", "category": "subjectivism", "points": 10 },
-      { "text": "Training can calibrate perception and create shared standards.", "category": "objectivism", "points": 10 },
-      { "text": "It helps, but taste remains partly individual.", "category": "neutralism", "points": 10 }
+      { "text": "Real-world examples and consistent practical outcomes.", "category": "neutralism", "points": 10 },
+      { "text": "Passionate or emotionally compelling reasoning.", "category": "subjectivism", "points": 10 },
+      { "text": "Logical arguments supported by data.", "category": "objectivism", "points": 10 }
     ]
   },
   {
     "id": 9,
-    "question": "If emotions are socially constructed, then:",
+    "question": "How do you select a book to read?",
     "choices": [
-      { "text": "They're just reflections of personal life experiences.", "category": "subjectivism", "points": 10 },
-      { "text": "They're shaped by culture and can be standardized.", "category": "objectivism", "points": 10 },
-      { "text": "They're both biological and cultural.", "category": "neutralism", "points": 10 }
+      { "text": "By checking reviews, credibility, and topic quality.", "category": "objectivism", "points": 10 },
+      { "text": "Recommendations from people with similar interests.", "category": "neutralism", "points": 10 },
+      { "text": "The cover, feel, or emotional appeal.", "category": "subjectivism", "points": 10 }
     ]
   },
   {
     "id": 10,
-    "question": "The best way to study emotions in science is:",
+    "question": "When learning something new, what motivates you most?",
     "choices": [
-      { "text": "Through introspection and personal accounts.", "category": "subjectivism", "points": 10 },
-      { "text": "Through psychology, sociology, and empirical calibration.", "category": "objectivism", "points": 10 },
-      { "text": "By combining introspection with social science.", "category": "neutralism", "points": 10 }
+      { "text": "Seeing how it applies to real-life situations.", "category": "neutralism", "points": 10 },
+      { "text": "Feeling inspired or emotionally engaged.", "category": "subjectivism", "points": 10 },
+      { "text": "Clear concepts, structure, and measurable progress.", "category": "objectivism", "points": 10 }
     ]
   }
 ]
